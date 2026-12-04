@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="李英韬的个人学术主页，研究方向包括三维重建与神经渲染、多模态融合与计算成像、事件视觉。">
+  <meta name="description" content="李英韬的个人学术主页，研究兴趣包括主动感知、三维视觉与推理加速。">
   <meta name="author" content="Yingtao Li">
   <meta name="theme-color" content="#eef1f5">
   <title>李英韬 | Academic Homepage</title>
   <link rel="stylesheet" href="css/site.css">
   <script src="js/site.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">跳到主要内容</a>
+<body class="home-page">
+  <a class="skip-link" href="#main"><span class="zh">跳到主要内容</span><span class="en">Skip to content</span></a>
   <div class="container">
     <div class="page-topbar">
       <button id="language-toggle" class="language-button" type="button" aria-label="切换中英文">EN</button>
@@ -21,143 +21,153 @@
       <div class="profile-info">
         <h1><span class="zh">李英韬</span><span class="en">Yingtao Li</span> <span class="name-secondary"><span class="zh">Yingtao Li</span><span class="en">李英韬</span></span></h1>
         <p class="role"><span class="zh">大连理工大学 · 人工智能本科生</span><span class="en">AI Undergraduate · Dalian University of Technology</span></p>
-        <p class="research-line"><span class="zh">研究方向：三维重建与神经渲染、多模态融合与计算成像、事件视觉</span><span class="en">Research: 3D reconstruction & neural rendering, multimodal fusion & computational imaging, event-based vision</span></p>
-        <div class="profile-links" aria-label="个人链接">
+        <p class="research-line"><span class="zh">我研究主动感知、三维视觉与推理加速。</span><span class="en">I study active perception, 3D vision, and inference acceleration.</span></p>
+        <div class="profile-links home-contact" aria-label="个人链接 / Profile links">
           <a class="social-btn" href="https://github.com/Passwerob" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
           <a class="social-btn" href="https://scholar.google.com/citations?hl=zh-CN&user=u9zD2DIAAAAJ" target="_blank" rel="noreferrer">Google Scholar <span aria-hidden="true">↗</span></a>
           <a class="social-btn" href="https://blog.csdn.net/2401_86810419" target="_blank" rel="noreferrer">CSDN <span aria-hidden="true">↗</span></a>
           <a class="social-btn" href="mailto:yingtaoli38@gmail.com">Email <span aria-hidden="true">↗</span></a>
-          <a class="social-btn" href="notes/"><span class="zh">碎碎念</span><span class="en">Notes</span> <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <img class="avatar" src="assets/photo.jpg" alt="李英韬的照片" width="1536" height="1024">
     </header>
 
     <main id="main">
-      <section class="bio-section" aria-labelledby="bio-title">
-        <h2 id="bio-title"><span class="zh">简介</span><span class="en">About</span></h2>
-        <div class="bio-text-box">
-          <p class="zh">我目前就读于大连理工大学人工智能专业，大一至大二学业排名 9/51。研究兴趣集中在三维重建与神经渲染、多模态融合与计算成像。</p>
-          <p class="en">I study Artificial Intelligence at Dalian University of Technology. My academic rank over the first two years is 9/51. My interests are 3D reconstruction and neural rendering, multimodal fusion, and computational imaging.</p>
-          <p class="zh">两篇论文分别被 CVPR 2026 与 IEEE T-CSVT 接收。目前正在探索 Agent 系统与三维视觉的结合。</p>
-          <p class="en">Two papers have been accepted by CVPR 2026 and IEEE T-CSVT. I am currently exploring the intersection of agent systems and 3D vision.</p>
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title"><span class="zh">教育经历</span><span class="en">Education</span></h2>
+        <div class="degree-entry">
+          <span class="degree-period">[<time datetime="2024-09">2024.09</time>–<span class="zh">至今</span><span class="en">present</span>]</span>
+          <div><p class="zh">在大连理工大学<strong>未来技术学院</strong>攻读人工智能专业工学学士学位。</p>
+          <p class="en">Pursuing a B.Eng. in Artificial Intelligence at the <strong>School of Future Technology</strong>, Dalian University of Technology, Dalian, China.</p>
+          </div>
         </div>
       </section>
 
-      <section aria-labelledby="research-title">
-        <h2 id="research-title"><span class="zh">研究成果</span><span class="en">Research</span></h2>
-        <p class="section-note zh">论文链接会随着公开状态更新。</p>
-        <p class="section-note en">Links are updated as each paper becomes public.</p>
-        <div class="paper-list">
-          <article class="paper-card">
-            <div class="paper-content">
-              <h3>Style-GRPO</h3>
-              <p class="paper-title">Semantic-Aware Preference Optimization for Image Style Transfer Guided by Reward Modeling</p>
-              <p class="paper-desc zh">面向图像风格迁移的语义感知偏好优化方法。</p>
-              <p class="paper-desc en">Semantic-aware preference optimisation for image style transfer.</p>
-              <div class="tag-row"><span class="badge badge-venue">CVPR 2026</span><a class="badge badge-link" href="https://www.falcary.com/assets/files/StyleGRPO.pdf" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a></div>
+      <section id="research" aria-labelledby="work-title">
+        <h2 id="work-title"><span class="zh">研究成果与项目</span><span class="en">Research &amp; Projects</span><small class="author-note"><sup>*</sup> <span class="zh">同等贡献</span><span class="en">Equal contribution</span></small></h2>
+        <div class="work-list">
+          <article class="work-card" id="evgaze">
+            <a class="work-image" href="EvGaze/assets/teaser.png" aria-label="EvGaze teaser">
+              <img src="EvGaze/assets/teaser.png" width="2034" height="908" alt="EvGaze event camera prototype and optical excitation results" decoding="async">
+            </a>
+            <div class="work-content">
+              <h3><a href="https://arxiv.org/abs/2611.30641">EvGaze · Motion on Demand: Adaptive Optical Excitation for Event Cameras</a></h3>
+              <p class="work-authors" lang="en"><strong>Yingtao Li</strong><sup>*</sup>, Chaoran Feng<sup>*</sup>, Haoran Jiang<sup>*</sup>, Zhenyu Tang, Wangbo Yu, Zhankuo Xu, Jianbin Zhao, Li Yuan, Yonghong Tian</p>
+              <p class="work-venue"><i>arXiv, 2026</i></p>
+              <div class="work-links">
+                <a href="https://arxiv.org/abs/2611.30641">Paper</a>
+                <a href="EvGaze/index.html">Project Page</a>
+                <a href="https://github.com/Passwerob/EvGaze">Code</a>
+              </div>
             </div>
           </article>
-          <article class="paper-card">
-            <div class="paper-content">
-              <h3>CoherentGS</h3>
-              <p class="paper-title">Breaking the Vicious Cycle: Coherent 3D Gaussian Splatting from Sparse and Motion-Blurred Views</p>
-              <p class="paper-desc zh">面向稀疏视角和运动模糊输入的三维高斯泼溅重建。</p>
-              <p class="paper-desc en">Coherent 3D Gaussian Splatting from sparse and motion-blurred views.</p>
-              <div class="tag-row"><span class="badge badge-venue">IEEE T-CSVT</span><a class="badge badge-link" href="https://arxiv.org/abs/2512.10369" target="_blank" rel="noreferrer">arXiv <span aria-hidden="true">↗</span></a><a class="badge badge-link" href="https://potatobigroom.github.io/CoherentGS/" target="_blank" rel="noreferrer">Webpage <span aria-hidden="true">↗</span></a><a class="badge badge-link" href="https://github.com/PotatoBigRoom/CoherentGS" target="_blank" rel="noreferrer">Code <span aria-hidden="true">↗</span></a></div>
+          <article class="work-card" id="coherentgs">
+            <a class="work-image" href="assets/coherentgs-pipeline.png" aria-label="查看 CoherentGS 方法图 / View the CoherentGS pipeline">
+              <img src="assets/coherentgs-pipeline.png" alt="CoherentGS 方法流程，包含位姿初始化、去模糊与几何引导" width="1386" height="567" loading="lazy" decoding="async">
+            </a>
+            <div class="work-content">
+              <h3><a href="https://arxiv.org/abs/2512.10369">CoherentGS · Breaking the Vicious Cycle: Coherent 3D Gaussian Splatting from Sparse and Motion-Blurred Views</a></h3>
+              <p class="work-authors" lang="en">Zhankuo Xu<sup>*</sup>, Chaoran Feng<sup>*</sup>, <strong>Yingtao Li</strong>, Jianbin Zhao, Jiashu Yang, Wangbo Yu, Li Yuan, Yonghong Tian</p>
+              <p class="work-venue"><i><a href="https://doi.org/10.1109/TCSVT.2026.3700148">IEEE TCSVT, 2026</a></i></p>
+              <div class="work-links">
+                <a href="https://arxiv.org/abs/2512.10369">Paper</a>
+                <a href="https://potatobigroom.github.io/CoherentGS/">Project Page</a>
+                <a href="https://github.com/PotatoBigRoom/CoherentGS">Code</a>
+              </div>
             </div>
           </article>
-          <article class="paper-card">
-            <div class="paper-content">
-              <h3>EvGaze</h3>
-              <p class="paper-title">Motion on Demand: Adaptive Optical Excitation for Event Cameras</p>
-              <p class="paper-desc zh">按需调节旋转楔形棱镜，为事件相机自适应地提供光学激励。</p>
-              <p class="paper-desc en">Adaptive optical excitation for event cameras with a regulated rotating wedge prism.</p>
-              <div class="tag-row"><a class="badge badge-link" href="https://arxiv.org/abs/2611.30641" target="_blank" rel="noreferrer">arXiv <span aria-hidden="true">↗</span></a><a class="badge badge-link" href="https://passwerob.github.io/EvGaze/" target="_blank" rel="noreferrer">Webpage <span aria-hidden="true">↗</span></a></div>
+          <article class="work-card" id="style-grpo">
+            <a class="work-image" href="assets/style-grpo-style-reward.webp" aria-label="查看 StyleReward 数据构建图 / View the StyleReward data pipeline">
+              <img src="assets/style-grpo-style-reward.webp" alt="StyleReward-Dataset 的风格参考、内容数据与偏好图对构建流程" width="1100" height="391" loading="lazy" decoding="async">
+            </a>
+            <div class="work-content">
+              <h3><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_Style-GRPO_Semantic-Aware_Preference_Optimization_for_Image_Style_Transfer_Guided_by_CVPR_2026_paper.pdf">Style-GRPO: Semantic-Aware Preference Optimization for Image Style Transfer Guided by Reward Modeling</a></h3>
+              <p class="work-authors" lang="en">Jianbin Zhao<sup>*</sup>, Chaoran Feng<sup>*</sup>, Miao Yu<sup>*</sup>, <strong>Yingtao Li</strong>, Zhenyu Tang, Wangbo Yu, Yian Zhao, Xiaomin Li, Li Yuan, Yonghong Tian</p>
+              <p class="work-venue"><i>CVPR, 2026</i></p>
+              <div class="work-links">
+                <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_Style-GRPO_Semantic-Aware_Preference_Optimization_for_Image_Style_Transfer_Guided_by_CVPR_2026_paper.pdf">Paper</a>
+              </div>
+            </div>
+          </article>
+          <article id="nocturne3d" class="work-card">
+            <a class="work-image" href="assets/nocturne3d-pipeline.webp" aria-label="Nocturne3D 方法图 / Method overview">
+              <img src="assets/nocturne3d-pipeline.webp" width="2064" height="1220" alt="Nocturne3D 方法总览" loading="lazy" decoding="async">
+            </a>
+            <div class="work-content">
+              <h3><a href="papers/Nocturne3D.pdf" type="application/pdf">Nocturne3D: Trust-Region Event-Guided Feed-Forward 3D Reconstruction in Low Light</a></h3>
+              <p class="work-authors" lang="en">Chaoran Feng<sup>*</sup>, <strong>Yingtao Li</strong><sup>*</sup>, Yuchen Li, Zhenyu Tang, Jianbin Zhao, Zhankuo Xu, Juntong Wu, Wangbo Yu, Li Yuan, Yonghong Tian</p>
+              <div class="work-links"><a href="papers/Nocturne3D.pdf" type="application/pdf">Paper</a></div>
+            </div>
+          </article>
+          <article id="cache3d" class="work-card">
+            <a class="work-image" href="assets/cache3d-pipeline.webp" aria-label="Cache3D 方法图 / Method overview">
+              <img src="assets/cache3d-pipeline.webp" width="1397" height="1067" alt="Cache3D 方法总览" loading="lazy" decoding="async">
+            </a>
+            <div class="work-content">
+              <h3><a href="papers/Cache3D.pdf" type="application/pdf">Cache3D: Adaptive Caching for Faster Structured 3D Latent Diffusion</a></h3>
+              <p class="work-authors" lang="en">Zhankuo Xu<sup>*</sup>, <strong>Yingtao Li</strong><sup>*</sup>, Yanming Yang, Yuanbo Xiangli</p>
+              <div class="work-links"><a href="papers/Cache3D.pdf" type="application/pdf">Paper</a></div>
+            </div>
+          </article>
+          <article id="robotics" class="work-card">
+            <a class="work-image" href="assets/companion-robot-system.png" aria-label="查看机器人系统全图 / View the full robot system diagram">
+              <img src="assets/companion-robot-system.png" alt="移动服务机器人平台的系统架构、机械建模和整机联调流程" width="1671" height="941" decoding="async">
+            </a>
+            <div class="work-content">
+              <h3><span class="zh">三足万向轮家庭陪护机器人</span><span class="en">Three-Wheeled Companion Robot</span></h3>
+              <p class="work-authors"><span class="zh">项目作者</span><span class="en">Authors</span> · Yinuo Zhao<sup>*</sup>, <strong>Yingtao Li</strong><sup>*</sup>, Jin Tan<sup>*</sup></p>
+              <p class="work-authors"><span class="zh">指导教师</span><span class="en">Advisors</span> · Chunyu Cheng, Feilong Wang</p>
+              <p class="work-venue"><i><span class="zh">RAICOM 全国一等奖 · RoboCup 中国赛专项赛全国三等奖</span><span class="en">RAICOM National First Prize · RoboCup China National Third Prize</span></i></p>
             </div>
           </article>
         </div>
-        <p class="availability-note"><span class="zh">部分研究项目暂未开源，受相关政策和所在单位限制。如需了解更多，欢迎<a href="mailto:yingtaoli38@gmail.com">通过邮件联系</a>。</span><span class="en">Some research projects are not open-sourced due to applicable policies and institutional constraints. Please <a href="mailto:yingtaoli38@gmail.com">email me</a> if you would like to learn more.</span></p>
       </section>
 
-      <section aria-labelledby="experience-title">
-        <h2 id="experience-title"><span class="zh">经历时间线</span><span class="en">Timeline</span></h2>
-        <div class="timeline">
-          <div class="timeline-row">
-            <time datetime="2024">2024 - <span class="zh">至今</span><span class="en">Present</span></time>
-            <div>
-              <h3><span class="zh">大连理工大学</span><span class="en">Dalian University of Technology</span></h3>
-              <p><span class="zh">人工智能专业，工学学士在读</span><span class="en">B.Eng. candidate in Artificial Intelligence</span></p>
-            </div>
+      <section id="timeline" aria-label="时间线 / Timeline">
+        <div class="event-console">
+          <div class="event-months" role="tablist" aria-label="月份 / Months">
+            <button type="button" role="tab" id="month-2025-09" aria-label="2025-09 · National Scholarship" aria-controls="event-2025-09" aria-selected="false" tabindex="-1"><time datetime="2025-09">2025.09</time></button>
+            <button type="button" role="tab" id="month-2026-02" aria-label="2026-02 · Style-GRPO" aria-controls="event-2026-02" aria-selected="false" tabindex="-1"><time datetime="2026-02">2026.02</time></button>
+            <button type="button" role="tab" id="month-2026-05" aria-label="2026-05 · CoherentGS" aria-controls="event-2026-05" aria-selected="false" tabindex="-1"><time datetime="2026-05">2026.05</time></button>
+            <button type="button" role="tab" id="month-2026-07" aria-label="2026-07 · Collegiate Computing Contest" aria-controls="event-2026-07" aria-selected="false" tabindex="-1"><time datetime="2026-07">2026.07</time></button>
+            <button type="button" role="tab" id="month-2026-08" aria-label="2026-08 · RAICOM" aria-controls="event-2026-08" aria-selected="false" tabindex="-1"><time datetime="2026-08">2026.08</time></button>
+            <button type="button" role="tab" id="month-2026-09" aria-label="2026-09 · RoboCup China" aria-controls="event-2026-09" aria-selected="false" tabindex="-1"><time datetime="2026-09">2026.09</time></button>
+            <button type="button" role="tab" id="month-2026-11" aria-label="2026-11 · EvGaze / AIC" aria-controls="event-2026-11" aria-selected="true" tabindex="0"><time datetime="2026-11">2026.11</time></button>
           </div>
-
-          <div class="timeline-row">
-            <time datetime="2025-02">2025.02 - 2026.04</time>
-            <div>
-              <h3><span class="zh">大连理工大学 IIAU 本科生科研</span><span class="en">Undergraduate Research · IIAU, DUT</span></h3>
-              <p class="advisor"><span class="zh">指导教师：贾旭（教授）</span><span class="en">Advisor: Prof. Xu Jia</span></p>
-            </div>
-          </div>
-
-          <div class="timeline-row">
-            <time datetime="2025-12">2025.12</time>
-            <div>
-              <h3>🏆 <span class="zh">国家奖学金</span><span class="en">National Scholarship</span></h3>
-              <p><span class="zh">2024–2025 学年度本专科生国家奖学金</span><span class="en">National Scholarship for 2024–2025</span></p>
-            </div>
-          </div>
-
-          <div class="timeline-row">
-            <time datetime="2026-02">2026.02</time>
-            <div>
-              <h3>✅ Style-GRPO · CVPR 2026</h3>
-              <p><span class="zh">论文被接收</span><span class="en">Paper accepted</span></p>
-            </div>
-          </div>
-
-          <div class="timeline-row">
-            <time datetime="2026-05">2026.05</time>
-            <div>
-              <h3>✅ CoherentGS · IEEE TCSVT</h3>
-              <p><span class="zh">论文被接收</span><span class="en">Paper accepted</span></p>
-            </div>
-          </div>
-
-          <div class="timeline-row">
-            <time datetime="2026-07">2026.07 - 08</time>
-            <div>
-              <h3>🏆 <span class="zh">中国大学生计算机设计大赛 · 全国二等奖</span><span class="en">China Collegiate Computing Contest · National 2nd Prize</span></h3>
-              <p class="advisor"><span class="zh">指导教师：刘胜蓝（副教授）</span><span class="en">Advisor: Assoc. Prof. Shenglan Liu</span></p>
-            </div>
-          </div>
-
-          <div class="timeline-row">
-            <time datetime="2026-08">2026.08</time>
-            <div>
-              <h3>🏆 <span class="zh">RAICOM 机器人开发者大赛全国总决赛 · 全国一等奖</span><span class="en">RAICOM Robot Developer Contest Finals · National 1st Prize</span></h3>
-              <p class="advisor"><span class="zh">指导教师：程春雨（高级工程师）、王飞龙（工程师）</span><span class="en">Advisors: Sr. Eng. Chunyu Cheng, Eng. Feilong Wang</span></p>
-            </div>
-          </div>
-
-          <div class="timeline-row">
-            <time datetime="2026-08">2026.08</time>
-            <div>
-              <h3>🏆 <span class="zh">中国机器人大赛暨 RoboCup 中国赛专项赛 · 全国三等奖</span><span class="en">China Robot Competition &amp; RoboCup China · National 3rd Prize</span></h3>
-              <p class="advisor"><span class="zh">指导教师：程春雨（高级工程师）、王飞龙（工程师）</span><span class="en">Advisors: Sr. Eng. Chunyu Cheng, Eng. Feilong Wang</span></p>
-            </div>
-          </div>
+          <article role="tabpanel" id="event-2025-09" aria-labelledby="month-2025-09" tabindex="0" class="event-detail" hidden>
+            <div><p class="event-result"><span class="zh">2024–2025 学年度</span><span class="en">2024–2025 academic year</span></p><h3><span class="zh">国家奖学金</span><span class="en">National Scholarship</span></h3><p class="event-caption"><span class="zh">大连理工大学，未来技术学院。</span><span class="en">School of Future Technology, Dalian University of Technology.</span></p></div>
+          </article>
+          <article role="tabpanel" id="event-2026-02" aria-labelledby="month-2026-02" tabindex="0" class="event-detail" hidden>
+            <div><p class="event-result"><span class="zh">CVPR 2026 录用</span><span class="en">Accepted at CVPR 2026</span></p><h3><span class="zh">Style-GRPO</span><span class="en">Style-GRPO</span></h3><p class="event-caption"><span class="zh">参与风格迁移偏好数据集的构建。</span><span class="en">Contributed to the style-transfer preference dataset.</span></p></div><img src="assets/style-grpo-style-reward.webp" alt="" decoding="async">
+          </article>
+          <article role="tabpanel" id="event-2026-05" aria-labelledby="month-2026-05" tabindex="0" class="event-detail" hidden>
+            <div><p class="event-result"><span class="zh">IEEE TCSVT 录用</span><span class="en">Accepted by IEEE TCSVT</span></p><h3><span class="zh">CoherentGS</span><span class="en">CoherentGS</span></h3><p class="event-caption"><span class="zh">负责视角选择和多场景评估。</span><span class="en">Worked on view selection and multi-scene evaluation.</span></p></div><img src="assets/coherentgs-pipeline.png" alt="" decoding="async">
+          </article>
+          <article role="tabpanel" id="event-2026-07" aria-labelledby="month-2026-07" tabindex="0" class="event-detail" hidden>
+            <div><p class="event-result"><span class="zh">全国二等奖</span><span class="en">National second prize</span></p><h3><span class="zh">计算机设计大赛</span><span class="en">Collegiate Computing Contest</span></h3><p class="event-caption"><span class="zh">中国大学生计算机设计大赛。指导教师为刘胜蓝。</span><span class="en">China Collegiate Computing Contest. Advised by Shenglan Liu.</span></p></div>
+          </article>
+          <article role="tabpanel" id="event-2026-08" aria-labelledby="month-2026-08" tabindex="0" class="event-detail" hidden>
+            <div><p class="event-result"><span class="zh">全国一等奖</span><span class="en">National first prize</span></p><h3><span class="zh">RAICOM</span><span class="en">RAICOM</span></h3><p class="event-caption"><span class="zh">三足万向轮家庭陪护机器人参加 RAICOM 机器人开发者大赛全国总决赛。</span><span class="en">Our three-wheeled companion robot competed in the RAICOM Robot Developer Contest national finals.</span></p></div><img src="assets/companion-robot-system.png" alt="" decoding="async">
+          </article>
+          <article role="tabpanel" id="event-2026-09" aria-labelledby="month-2026-09" tabindex="0" class="event-detail" hidden>
+            <div><p class="event-result"><span class="zh">专项赛全国三等奖</span><span class="en">National third prize, special event</span></p><h3><span class="zh">RoboCup 中国赛</span><span class="en">RoboCup China</span></h3><p class="event-caption"><span class="zh">三足万向轮家庭陪护机器人参加中国机器人大赛暨 RoboCup 中国赛专项赛。</span><span class="en">Our three-wheeled companion robot competed in the China Robot Competition and RoboCup China special event.</span></p></div><img src="assets/companion-robot-system.png" alt="" decoding="async">
+          </article>
+          <article role="tabpanel" id="event-2026-11" aria-labelledby="month-2026-11" tabindex="0" class="event-detail event-pair">
+            <div class="event-release">
+            <div><p class="event-result"><span class="zh">论文公开</span><span class="en">Paper released</span></p><h3><span class="zh">EvGaze</span><span class="en">EvGaze</span></h3><p class="event-caption"><span class="zh">事件相机主动感知研究，论文与原型演示公开。</span><span class="en">Paper and prototype demonstration on active sensing with event cameras.</span></p></div><img src="EvGaze/assets/teaser.png" alt="" decoding="async"></div>
+            <div class="event-award"><p class="event-result"><span class="zh">全国二等奖</span><span class="en">National second prize</span></p><h3>AIC</h3><p class="event-caption"><span class="zh">全球校园人工智能算法精英大赛</span><span class="en">Global Campus AI Algorithm Competition</span></p></div>
+          </article>
         </div>
       </section>
 
       <section aria-labelledby="opportunities-title" class="opportunities-section">
         <h2 id="opportunities-title"><span class="zh">申请方向</span><span class="en">Opportunities</span></h2>
-        <div class="opportunities-box"><p class="zh">关注研究实习、硕士推免与三维视觉相关的长期合作机会。</p><p class="en">Open to research internships, graduate opportunities, and long-term collaborations in 3D vision.</p><a href="mailto:yingtaoli38@gmail.com">yingtaoli38@gmail.com <span aria-hidden="true">↗</span></a></div>
+        <div class="opportunities-box"><p class="zh">欢迎交流事件视觉、三维重建及机器人感知方向的研究实习、推免和长期合作机会。</p><p class="en">Open to research internships, graduate opportunities, and long-term collaborations in event-based vision, 3D reconstruction, and robotic perception.</p><a href="mailto:yingtaoli38@gmail.com">Contact me</a></div>
       </section>
     </main>
 
     <footer class="page-footer">
       <span>© <span id="year">2026</span> Yingtao Li</span>
-      <a href="notes/"><span class="zh">碎碎念</span><span class="en">Notes</span> <span aria-hidden="true">↗</span></a>
     </footer>
   </div>
 </body>

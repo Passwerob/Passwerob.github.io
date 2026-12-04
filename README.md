@@ -1,14 +1,9 @@
 # Yingtao Li Personal Website
 
-Static personal website and blog for Yingtao Li.
+Open `index.html` to preview the static site locally.
 
-## Structure
-
-- `index.html`: personal homepage
-- `blog/`: blog posts organized by publication date
-- `css/site.css`: shared site and article styles
-- `js/site.js`: language switcher, mobile navigation, reveal effects, blog sorting and filtering
-- `images/`: site images
-- `assets/fonts/`: self-hosted fonts and licenses
-
-The project uses plain HTML, CSS and JavaScript and can be deployed directly with GitHub Pages.
+- `index.html` contains the publications, projects, preprints and timeline on one page.
+- The two author preprints are in `papers/`. Older paper-index links resolve to the homepage entries.
+- `cv/index.html` links paper titles directly to their publications or local preprint PDFs.
+- `EvGaze/` contains the public EvGaze project page.
+- `css/site.css` and `js/site.js` provide the shared styling and language switch.
